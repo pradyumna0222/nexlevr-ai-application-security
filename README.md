@@ -1,7 +1,5 @@
 
-# Nexlevr – AI Application Security Beginner Track
-
-This repository contains my work for the Nexlevr AI Application Security Beginner Track.
+# Nexlevr – AI Application Security 
 
 ## Quest Reports
 
