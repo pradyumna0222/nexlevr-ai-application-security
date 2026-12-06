@@ -29,6 +29,3 @@ Study of direct and indirect prompt injection, attack scenarios, security risks,
 - AI Risk Assessment
 - Secure AI Application Design
 
-## Note
-
-The reports are prepared for educational purposes. Scenario-based examples are illustrative, and the chatbot evaluation has the limitations described in its report.
